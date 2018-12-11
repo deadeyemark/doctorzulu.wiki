@@ -1,0 +1,1 @@
+BASH: [Bourne Again Shell](https://searchdatacenter.techtarget.com/definition/bash-Bourne-Again-Shell)
